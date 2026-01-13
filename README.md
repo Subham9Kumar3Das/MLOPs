@@ -15,7 +15,7 @@
 
 
 ### Train
-python src/train.py
+`python src/train.py`
 
 ### Evaluate
 `python src/evaluate.py`
